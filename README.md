@@ -1,46 +1,50 @@
-# 👋 Hi, I'm Toghrul Mammadli!
-
-🎯 I'm a **Backend Developer** passionate about building robust and scalable systems.  
-With solid experience in **Python/Django** and **Node.js**, I enjoy working across different back-end technologies and sometimes I also work with **React** to improve my frontend skills.
+<h1 align="center">Hi 👋, I'm Toghrul Mammadli</h1>
+<h3 align="center">Backend Developer | MSc in AI & Data Science | Computer Vision Enthusiast</h3>
 
 ---
 
-## 💻 Tech Stack
+## 🔭 Mission: Continuous Growth in AI
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" width="60"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" title="Django" width="60"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="JavaScript" width="60"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" title="React" width="60"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" title="Node.js" width="60"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" title="Express.js" width="60"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" title="Java" width="60"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" title="Spring" width="60"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" title="Docker" width="60"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="60"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="60"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" alt="Linux" width="60"/>
+I am deeply passionate about **continuous self-improvement** and expanding my horizons in Computer Science. Coming from a solid backend engineering background, my main goal is to master **Artificial Intelligence** and Computer Vision, bridging the gap between traditional software development and intelligent systems.
 
+### ⚡ What I'm currently working on:
+* 📊 Working with **multimodal datasets** (Camera, LiDAR, Radar) to build robust perception models.
+* 🎮 Developing fun, **browser-based multiplayer games** to play with friends.
+* 📚 Documenting and sharing my continuous learning journey across **Data Science (DS), Machine Learning (ML), and Deep Learning (DL)**.
+* 🎯 **Target Project:** Developing and deploying a **self-learning chess AI model** from scratch.
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+**AI, Data Science & Computer Vision** <p align="left">
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/numpy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/ROS%202-22314E?style=for-the-badge&logo=ros&logoColor=white" />
+  <img src="https://img.shields.io/badge/CVAT-FF6A00?style=for-the-badge&logo=cvat&logoColor=white" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=py,opencv,sklearn" />
+</p>
+
+**Backend & Full-Stack Foundation** <p align="left">
+  <img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs,express,spring,java,js,react" />
+</p>
+
+**Databases, DevOps & Architecture** <p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,git,linux,bash" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Engineering Metrics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TogrulMemmedli&show_icons=true&theme=default&include_all_commits=true&count_private=true" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TogrulMemmedli&layout=compact&theme=default" width="49%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TogrulMemmedli&theme=tokyonight&hide_border=true" width="50%" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=TogrulMemmedli&theme=default" width="60%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TogrulMemmedli&layout=compact&theme=tokyonight&hide_border=true&langs_count=4" width="50%" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TogrulMemmedli&theme=default" width="80%" />
-</p>
-
-After adding all of these stats, I realized I should probably make some repositories public too...
-
----
+<br>
 
