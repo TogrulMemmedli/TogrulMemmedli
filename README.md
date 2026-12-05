@@ -1,50 +1,74 @@
-<h1 align="center">Hi 👋, I'm Toghrul Mammadli</h1>
-<h3 align="center">Backend Developer | MSc in AI & Data Science | Computer Vision Enthusiast</h3>
+# Hi 👋, I'm Toghrul Mammadli
+
+### Data Science & AI | Machine Learning | Computer Vision | PhD Student in Computer Science
 
 ---
 
-## 🔭 Mission: Continuous Growth in AI
+## 🔭 About Me
 
-I am deeply passionate about **continuous self-improvement** and expanding my horizons in Computer Science. Coming from a solid backend engineering background, my main goal is to master **Artificial Intelligence** and Computer Vision, bridging the gap between traditional software development and intelligent systems.
+I am passionate about **Artificial Intelligence, Data Science, and Machine Learning**, with a strong interest in understanding and building intelligent systems.
 
-### ⚡ What I'm currently working on:
-* 📊 Working with **multimodal datasets** (Camera, LiDAR, Radar) to build robust perception models.
-* 🎮 Developing fun, **browser-based multiplayer games** to play with friends.
-* 📚 Documenting and sharing my continuous learning journey across **Data Science (DS), Machine Learning (ML), and Deep Learning (DL)**.
-* 🎯 **Target Project:** Developing and deploying a **self-learning chess AI model** from scratch.
+Holding an MSc in Data Science and Artificial Intelligence, I am currently pursuing a **PhD in Computer Science**.
+
+My technical interests include Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, and Large Language Models. I enjoy combining theoretical knowledge with hands-on engineering to develop practical AI solutions.
+
+I also have experience in software development, particularly in backend and web technologies, which allows me to approach AI projects from both research and engineering perspectives.
+
+## ⚡ What I'm Currently Exploring
+
+- **Data Science & Machine Learning:** Data analysis, feature engineering, model development, and evaluation.
+- **Deep Learning & Computer Vision:** Exploring neural network architectures, visual perception, and multimodal learning.
+- **Retrieval-Augmented Generation (RAG):** Building end-to-end RAG systems with document processing, embeddings, vector search, reranking, and LLM integration.
+- **Large Language Models:** Exploring local LLM deployment, inference, prompt engineering, and LangChain.
+- **Research & Development:** Exploring research opportunities and practical applications of AI, particularly in computer vision.
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,js" />
+</p>
+
+**Data Science, Machine Learning & Deep Learning**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch" />
+</p>
+
+**Computer Vision & AI**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=opencv" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+</p>
+
+**Backend & Web Development**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs,express,react,html,css" />
+</p>
+
+**Databases, DevOps & Tools**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,elasticsearch,redis,docker,linux,git,github" />
+</p>
 
 ---
 
-## 🛠️ Tech Stack & Tools
-
-**AI, Data Science & Computer Vision** <p align="left">
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/numpy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/ROS%202-22314E?style=for-the-badge&logo=ros&logoColor=white" />
-  <img src="https://img.shields.io/badge/CVAT-FF6A00?style=for-the-badge&logo=cvat&logoColor=white" />
-  <br>
-  <img src="https://skillicons.dev/icons?i=py,opencv,sklearn" />
+## 📊 GitHub Statistics
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TogrulMemmedli&theme=tokyonight&hide_border=true" width="80%" />
 </p>
-
-**Backend & Full-Stack Foundation** <p align="left">
-  <img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs,express,spring,java,js,react" />
-</p>
-
-**Databases, DevOps & Architecture** <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,git,linux,bash" />
-</p>
-
----
-
-## 📊 Engineering Metrics
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TogrulMemmedli&theme=tokyonight&hide_border=true" width="50%" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TogrulMemmedli&theme=tokyonight" width="100%" />
 </p>
+
+---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TogrulMemmedli&layout=compact&theme=tokyonight&hide_border=true&langs_count=4" width="50%" />
+  <i>Exploring intelligence through data, algorithms, and engineering.</i>
 </p>
-
-<br>
-
