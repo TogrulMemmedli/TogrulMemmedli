@@ -1,25 +1,31 @@
 ![Toghrul Mammadli · Data Science and AI · PhD Student in Computer Science](./banner.svg)
 
-I like to understand how machine learning systems work by building them from scratch. My recent work combines natural language processing and backend engineering around one question. **How can we find the right passage in a document before a local language model answers a question?**
+I’m a PhD student in Computer Science with an MSc in Data Science and Artificial Intelligence. My research interests include **computer vision** and **multimodal learning**, especially how models connect images with language.
 
-I hold an MSc in Data Science and Artificial Intelligence. As a PhD student in Computer Science, I’m especially interested in **computer vision** and how multimodal models connect images with language.
+In my recent projects, I’ve been working on **local document search**. When you ask a question about a PDF, which passages should the language model see?
 
-## Two ways to build a local RAG system
+## Featured work · Retrieval-augmented generation
 
-Both projects use Ollama for local inference. The difference is in how I build the retrieval pipeline.
+I built two local RAG pipelines with Ollama. Here’s where to start if you want to follow a question through the code.
 
-| Project | How it works |
+| Project | Inside the pipeline |
 | :--- | :--- |
-| [**RAG from Scratch**](https://github.com/TogrulMemmedli/rag-pipeline-from-scratch) | I use Python to connect Sentence Transformers embeddings with Elasticsearch and pass the retrieved context to Ollama. |
-| [**RAG with LangChain**](https://github.com/TogrulMemmedli/rag-with-langchain) | I use LangChain to coordinate retrieval with Hugging Face embeddings and ChromaDB. |
+| **[RAG from Scratch](https://github.com/TogrulMemmedli/rag-pipeline-from-scratch)** | Follow the [query router](https://github.com/TogrulMemmedli/rag-pipeline-from-scratch/blob/HEAD/routing/query_routing.py) to see how the system chooses between a general answer and document retrieval. The search pipeline uses Sentence Transformers and Elasticsearch. |
+| **[RAG with LangChain](https://github.com/TogrulMemmedli/rag-with-langchain)** | Trace a PDF from loading and chunking to ChromaDB. The [retrieval step](https://github.com/TogrulMemmedli/rag-with-langchain/blob/HEAD/retrieval.py) selects the five most similar chunks for a query. |
 
-## Learning through experiments
+## GitHub activity
 
-**[Mini LLM from Scratch](https://github.com/TogrulMemmedli/mini-LLM-from-scratch)** · I’m building a small language model to study how its components work together and evaluate what it learns.
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TogrulMemmedli&theme=tokyonight" alt="GitHub stars, commits, pull requests, issues and repositories contributed to" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TogrulMemmedli&theme=tokyonight" alt="Top languages by repository count" />
+</p>
 
-**[ToChess](https://github.com/TogrulMemmedli/tochess)** · I’m exploring how a chess model learns through self-play and games against human opponents.
+![Daily GitHub contributions over the past month](https://github-readme-activity-graph.vercel.app/graph?username=TogrulMemmedli&bg_color=0c1528&color=c3d3eb&line=54efce&point=9982ff&area=true&hide_border=true)
 
-**[AI Learning Roadmap](https://github.com/TogrulMemmedli/ai_learning_roadmap)** · My daily study notes pair the math behind machine learning and deep learning with code and projects.
+## More to explore
+
+- **[AI Learning Roadmap](https://github.com/TogrulMemmedli/ai_learning_roadmap)** — Hands-on notebooks on [AdaBoost](https://github.com/TogrulMemmedli/ai_learning_roadmap/blob/HEAD/day%207/07_Adaptive_Boosting.ipynb), [XGBoost](https://github.com/TogrulMemmedli/ai_learning_roadmap/blob/HEAD/day%208/08_XGBoost.ipynb) and [K-means clustering](https://github.com/TogrulMemmedli/ai_learning_roadmap/blob/HEAD/day%209/09_K-Means.ipynb).
+- **[Time Guardian](https://github.com/TogrulMemmedli/time-guardian)** — A Chrome extension that adds each minute spent on distracting sites to your daily work target.
 
 <details>
 <summary><strong>Tools I work with</strong></summary>
@@ -36,4 +42,4 @@ Both projects use Ollama for local inference. The difference is in how I build t
 
 ---
 
-[Browse all repositories ↗](https://github.com/TogrulMemmedli?tab=repositories) · [Beyond AI — my Letterboxd film calendar ↗](https://github.com/TogrulMemmedli/letterboxd-film-calendar)
+[Browse all repositories ↗](https://github.com/TogrulMemmedli?tab=repositories)
